@@ -18,6 +18,20 @@ Open http://localhost:3000. (No `.env` file is needed. See `.env.example` for pl
 Use **Chrome or Edge** for the microphone. Speech recognition in these browsers uses the internet.
 Without a microphone you can type sentences in the "No microphone?" box on the Elder screen.
 
+## Environment variables and API keys
+
+**The prototype needs no API keys and no environment variables.** It starts with `docker compose up` and shows its main screen without a `.env` file. Speech recognition and speech output use the browser's built-in features, and data is stored in the browser.
+
+`.env.example` lists the variables a future cloud version would use. They are placeholders and are **not read by this prototype**:
+
+| Variable | Purpose (future version) | Needed now? |
+|---|---|---|
+| `STT_API_KEY` | Hosted speech-to-text for better regional accents | No |
+| `TTS_API_KEY` | Hosted text-to-speech voices | No |
+| `SMS_API_KEY` | SMS / WhatsApp alerts to family | No |
+
+If a feature needs a key later, the app will show a "key not set" message instead of failing. Never commit real keys.
+
 ## Try this demo (about 2 minutes)
 
 1. **Elder** tab, tap the big microphone and say: *"Which tablet is for sugar?"*
